@@ -18,24 +18,12 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 
 ## 💬 Random Dev Quote
 
-name: Update Quote Readme
+<!--START_SECTION:quote-->
+"Every good work of software starts by scratching a developer’s personal itch."
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 2 * * *"
+— Eric S. Raymond
+<!--END_SECTION:quote-->
 
-permissions:
-  contents: write
-
-jobs:
-  update-readme:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: siddharth2016/quote-readme@main
-        with:
-          OPTION: quote
-          
 ## 🛠️ Tecnologias
 
 <p align="left">
