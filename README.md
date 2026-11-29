@@ -18,8 +18,11 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 
 ## 💬 Random Dev Quote
 
-<!--STARTS_HERE_QUOTE_README-->
-<!--ENDS_HERE_QUOTE_README-->
+<p align="center">
+  <a href="https://github.com/siddharth2016/quote-readme">
+    <img src="https://img.shields.io/badge/Random%20Dev%20Quote-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ## 🛠️ Tecnologias
 
