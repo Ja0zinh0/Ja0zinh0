@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Every good work of software starts by scratching a developer’s personal itch."
+"Once you stop learning you start dying."
 
-— Eric S. Raymond
+— Albert Einstein
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
