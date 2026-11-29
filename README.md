@@ -18,12 +18,24 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 
 ## 💬 Random Dev Quote
 
-<p align="center">
-  <a href="https://github.com/siddharth2016/quote-readme">
-    <img src="https://img.shields.io/badge/Random%20Dev%20Quote-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+name: Update Quote Readme
 
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 2 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: siddharth2016/quote-readme@main
+        with:
+          OPTION: quote
+          
 ## 🛠️ Tecnologias
 
 <p align="left">
