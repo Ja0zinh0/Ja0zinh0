@@ -1,20 +1,25 @@
-# Olá, eu sou `João ` 👋
+# Olá, eu sou `João` 👋
 
 > Em constante evolução, transformando aprendizado em código e ideias em soluções.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Estudante%20de-An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas-0A66C2?style=for-the-badge" alt="Estudante de Análise e Desenvolvimento de Sistemas" />
-  <img src="https://img.shields.io/badge/Foco-Desenvolvimento%20de%20Software-111827?style=for-the-badge" alt="Foco em Desenvolvimento de Software" />
-  <img src="https://img.shields.io/badge/Perfil-Aprendizado%20Cont%C3%ADnuo-16A34A?style=for-the-badge" alt="Aprendizado Continuo" />
+  <img src="https://img.shields.io/badge/Estudante%20de-An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas-0A66C2?style=for-the-badge" alt="Estudante de ADS" />
+  <img src="https://img.shields.io/badge/Foco-Desenvolvimento%20de%20Software-111827?style=for-the-badge" alt="Desenvolvimento de Software" />
+  <img src="https://img.shields.io/badge/Perfil-Aprendizado%20Cont%C3%ADnuo-16A34A?style=for-the-badge" alt="Aprendizado Contínuo" />
 </p>
 
 ## 🚀 Bio
 
-Sou estudante de Analise e Desenvolvimento de sistemas com grande interesse em tecnologia, desenvolvimento de software e aprendizado contínuo. Estou construindo minha trajetória como desenvolvedor, buscando evoluir constantemente por meio de estudos, prática e novos desafios.
+Sou estudante de Análise e Desenvolvimento de Sistemas com grande interesse em tecnologia, desenvolvimento de software e aprendizado contínuo. Estou construindo minha trajetória como desenvolvedor, buscando evoluir constantemente por meio de estudos, prática e novos desafios.
 
 ## 💡 Sobre mim
 
 Gosto de explorar tecnologias, entender como as coisas funcionam e transformar conhecimento em projetos práticos. Tenho uma postura dedicada, curiosa e comprometida com crescimento contínuo, sempre buscando melhorar minhas habilidades técnicas e desenvolver soluções cada vez mais consistentes.
+
+## 💬 Random Dev Quote
+
+<!--STARTS_HERE_QUOTE_README-->
+<!--ENDS_HERE_QUOTE_README-->
 
 ## 🛠️ Tecnologias
 
@@ -27,6 +32,7 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 </p>
 
 ## 📊 Linguagens mais usadas
+
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ja0zinh0&layout=compact&langs_count=8&theme=tokyonight" />
 </p>
@@ -47,7 +53,7 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
   <a href="https://www.linkedin.com/in/seuusuario/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/seuusuario" target="_blank">
+  <a href="https://github.com/Ja0zinh0" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
