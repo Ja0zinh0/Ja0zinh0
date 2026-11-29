@@ -4,6 +4,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "0 2 * * *"
+  push:
+    paths:
+      - ".github/workflows/update-quote.yml"
+      - ".github/scripts/update_quote.py"
 
 permissions:
   contents: write
