@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Once you stop learning you start dying."
+"Debugging time increases as a square of the program’s size."
 
-— Albert Einstein
+— Chris Wenham
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
