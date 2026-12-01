@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Debugging time increases as a square of the program’s size."
+"The very best technology never has as much impact as girlfriend or boyfriend trouble."
 
-— Chris Wenham
+— Tom DeMarco
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
