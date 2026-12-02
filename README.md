@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The very best technology never has as much impact as girlfriend or boyfriend trouble."
+"To achieve conceptual integrity, a design must proceed from one mind or a small group of agreeing minds."
 
-— Tom DeMarco
+— Fred Brooks
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
