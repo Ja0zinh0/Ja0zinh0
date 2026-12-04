@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"To achieve conceptual integrity, a design must proceed from one mind or a small group of agreeing minds."
+"Every computer language has its Shakespeares, and it is a joy to read their code. A well-written computer program possesses style, finesse, even humor—and a clarity that rivals the best prose."
 
-— Fred Brooks
+— Danny Hillis
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
