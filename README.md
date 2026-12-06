@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"How do we convince people that in programming simplicity and clarity — in short: what mathematicians call "elegance" — are not a dispensable luxury, but a crucial matter that decides between success and failure?"
+"There are few sources of energy so powerful as a procrastinating grad student."
 
-— Edsger W. Dijkstra
+— Paul Graham (programmer)
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
