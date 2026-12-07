@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"There are few sources of energy so powerful as a procrastinating grad student."
+"A language that doesn't affect the way you think about programming, is not worth knowing."
 
-— Paul Graham (programmer)
+— Alan Perlis
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
