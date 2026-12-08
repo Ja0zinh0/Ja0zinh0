@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"A language that doesn't affect the way you think about programming, is not worth knowing."
+"The next best thing to having good ideas is recognizing good ideas from your users."
 
-— Alan Perlis
+— Eric S. Raymond
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
