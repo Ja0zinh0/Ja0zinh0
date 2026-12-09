@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The next best thing to having good ideas is recognizing good ideas from your users."
+"Just because you've implemented something doesn't mean you understand it."
 
-— Eric S. Raymond
+— Brian Cantwell Smith
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
