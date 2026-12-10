@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Just because you've implemented something doesn't mean you understand it."
+"It is hard to think that a $2 billion company with 4,300-plus people couldn't compete with six people in blue jeans."
 
-— Brian Cantwell Smith
+— Steve Jobs
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
