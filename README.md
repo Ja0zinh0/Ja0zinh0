@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"It is hard to think that a $2 billion company with 4,300-plus people couldn't compete with six people in blue jeans."
+"The science of operations, as derived from mathematics more especially, is a science of itself, and has its own abstract truth and value."
 
-— Steve Jobs
+— Ada Lovelace
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
