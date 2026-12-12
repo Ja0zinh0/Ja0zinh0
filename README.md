@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The science of operations, as derived from mathematics more especially, is a science of itself, and has its own abstract truth and value."
+"As long as there were no machines, programming was no problem at all; when we had a few weak computers, programming became a mild problem, and now we have gigantic computers, programming has become an equally gigantic problem."
 
-— Ada Lovelace
+— Edsger W. Dijkstra
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
