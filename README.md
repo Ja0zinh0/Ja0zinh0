@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"As long as there were no machines, programming was no problem at all; when we had a few weak computers, programming became a mild problem, and now we have gigantic computers, programming has become an equally gigantic problem."
+"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live."
 
-— Edsger W. Dijkstra
+— Rick Osborne
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
