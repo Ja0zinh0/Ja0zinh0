@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live."
+"The good news about computers is that they do what you tell them to do. The bad news is that they do what you tell them to do."
 
-— Rick Osborne
+— Ted Nelson
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
