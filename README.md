@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The good news about computers is that they do what you tell them to do. The bad news is that they do what you tell them to do."
+"Any technological or managerial scheme to force documentation can be subverted by unwilling programmers."
 
-— Ted Nelson
+— Daniel T. Barry
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
