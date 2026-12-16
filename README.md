@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Any technological or managerial scheme to force documentation can be subverted by unwilling programmers."
+"All too many of our software systems are, architecturally, little more than shantytowns."
 
-— Daniel T. Barry
+— Joseph Yoder (computer scientist)
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
