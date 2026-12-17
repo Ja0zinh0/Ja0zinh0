@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"All too many of our software systems are, architecturally, little more than shantytowns."
+"The most important single aspect of software development is to be clear about what you are trying to build."
 
-— Joseph Yoder (computer scientist)
+— Bjarne Stroustrup
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
