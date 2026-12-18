@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The most important single aspect of software development is to be clear about what you are trying to build."
+"The difference between theory and practice is that in theory, there is no difference between theory and practice."
 
-— Bjarne Stroustrup
+— Richard Moore (engineer)
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
