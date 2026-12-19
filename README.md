@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"The difference between theory and practice is that in theory, there is no difference between theory and practice."
+"A good programmer is someone who looks both ways before crossing a one-way street."
 
-— Richard Moore (engineer)
+— Doug Linder
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
