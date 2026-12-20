@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"A good programmer is someone who looks both ways before crossing a one-way street."
+"I think you should always bear in mind that entropy is not on your side."
 
-— Doug Linder
+— Elon Musk
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
