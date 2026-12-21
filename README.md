@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"I think you should always bear in mind that entropy is not on your side."
+"A new idea comes suddenly and in a rather intuitive way. But intuition is nothing but the outcome of earlier intellectual experience."
 
-— Elon Musk
+— Albert Einstein
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
