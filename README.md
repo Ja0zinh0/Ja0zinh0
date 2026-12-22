@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"A new idea comes suddenly and in a rather intuitive way. But intuition is nothing but the outcome of earlier intellectual experience."
+"One man's constant is another man's variable."
 
-— Albert Einstein
+— Alan Perlis
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
