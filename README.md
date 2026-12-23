@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"One man's constant is another man's variable."
+"All too many of our software systems are, architecturally, little more than shantytowns."
 
-— Alan Perlis
+— Joseph Yoder (computer scientist)
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
