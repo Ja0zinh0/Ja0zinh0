@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"All too many of our software systems are, architecturally, little more than shantytowns."
+"Good people with a good process will outperform good people with no process every time."
 
-— Joseph Yoder (computer scientist)
+— Grady Booch
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
