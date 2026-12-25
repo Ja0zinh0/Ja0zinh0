@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Good people with a good process will outperform good people with no process every time."
+"In theory, there is no difference between theory and practice. But, in practice, there is."
 
-— Grady Booch
+— Jan L. A. van de Snepscheut
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
