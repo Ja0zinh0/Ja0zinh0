@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"In theory, there is no difference between theory and practice. But, in practice, there is."
+"One of the important implications of technical debt is that it must be serviced. If the debt grows large enough, eventually the company will spend more on servicing its debt than it invests in increasing the value of its other assets."
 
-— Jan L. A. van de Snepscheut
+— Steve McConnell
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
