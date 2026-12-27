@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"One of the important implications of technical debt is that it must be serviced. If the debt grows large enough, eventually the company will spend more on servicing its debt than it invests in increasing the value of its other assets."
+"What is programming? Some people call it a science, some people call it an art, some people call it a skill. I think it has aspects of all three."
 
-— Steve McConnell
+— Charles Simonyi
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
