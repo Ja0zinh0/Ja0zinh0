@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Programming is at least as difficult as developing a mathematical theory."
+"Two centuries ago Leibnitz invented a calculating machine which embodied most of the essential features of recent keyboard devices, but it could not then come into use. The economics of the situation were against it."
 
-— Daniel T. Barry
+— Vannevar Bush
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
