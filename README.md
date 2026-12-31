@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"Two centuries ago Leibnitz invented a calculating machine which embodied most of the essential features of recent keyboard devices, but it could not then come into use. The economics of the situation were against it."
+"I invented the term 'Object-Oriented', and I can tell you I did not have C++ in mind."
 
-— Vannevar Bush
+— Alan Kay
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
