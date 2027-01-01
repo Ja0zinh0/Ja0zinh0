@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"I invented the term 'Object-Oriented', and I can tell you I did not have C++ in mind."
+"We build our computer systems the way we build our cities: over time, without a plan, on top of ruins."
 
-— Alan Kay
+— Ellen Ullman
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
