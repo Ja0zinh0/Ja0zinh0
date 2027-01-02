@@ -19,9 +19,9 @@ Gosto de explorar tecnologias, entender como as coisas funcionam e transformar c
 ## 💬 Random Dev Quote
 
 <!--START_SECTION:quote-->
-"We build our computer systems the way we build our cities: over time, without a plan, on top of ruins."
+"Fools ignore complexity. Pragmatists suffer it. Some can avoid it. Geniuses remove it."
 
-— Ellen Ullman
+— Alan Perlis
 <!--END_SECTION:quote-->
 
 ## 🛠️ Tecnologias
